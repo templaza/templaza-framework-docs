@@ -19,19 +19,50 @@ All fields must have a **“Field Label”** and **“Field Name.”**
 
 ## Many field types
 
-You can choose between 25 different input types to add to custom fields, including text boxes, number fields, dropdown lists, checkboxes, radio buttons, image swatches, color swatches, date fields, and file upload.
+The field types below are available in the **Field Type** list.
 
-* **Text** – A normal text input field to collect single-line text
-* **Text area** – To collect multi-line text
-* **Email** – An input field to accept only email addresses
-* **Password** - A single-line text field whose value is obscured. Will alert user if site is not secure.
-* **URL** – A text field to accept only links (URLs)
-* **Number** – A number field to accept both decimal or whole numbers
-* **Select (drop-down)** – A dropdown field to select one option from a list of options
-* **Checkboxes** – To choose one or more options
-* **Radio buttons** – To select one option from multiple options
-* **True/false** – A single “yes or no” checkbox, which you usually know from “accept the terms of conditions” fields
-* **Paragraph** – If you want to add static blocks of text in between input fields, this does the trick!
+**Basic**
+
+* **Text** – A single line of text
+* **Text Area** – Several lines of text
+* **Number** – A decimal or whole number
+* **Email** – An email address
+* **Password** – A single line of text whose value is hidden while typing
+
+**Content**
+
+* **Wysiwyg Editor** – Formatted text, edited with the WordPress editor
+* **Image** – One image
+* **File** – One uploaded file
+* **Gallery** – Several images
+* **AP Icon** – An icon
+
+**Choice**
+
+* **Select** – A drop-down list of options
+* **Checkbox** – One or more options
+* **Radio Button** – One option from a list
+* **True / False** – A single yes or no checkbox
+
+**Relational**
+
+* **Page Link**, **Post Object** and **Relationship** – Links to other content on your site
+* **Taxonomy** – Terms of a taxonomy, such as a category
+* **User** – A user of your site
+
+**jQuery**
+
+* **Google Map** – A location on a map
+* **Date Picker** – A date
+* **Color Picker** – A color
+
+**Layout**
+
+* **Message** – Static text shown between fields in the edit form
+* **Tab** – Groups the fields that follow it into a tab
+* **Flexible Content** – Groups of fields that can be repeated and reordered
+
+There is no separate URL field. To collect a link, use a **Text** field.
 
 ## Custom field groups assignment
 
@@ -41,6 +72,7 @@ Besides protected custom fields (Video, Gallery, Category, Branch, and Price), a
 
 ## Configure field display
 
-By configuring the field display options, you can decide whether the custom field is shown in the listing view and search view or not.
+* **Show in listing view:** Shows the field value on product listing pages.
+* **Show in search view:** Shows the field as a filter in the product search form.
 
 ![field display](./img/field-display.jpeg)

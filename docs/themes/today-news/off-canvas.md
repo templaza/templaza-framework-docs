@@ -13,7 +13,7 @@ Plz go to Wp-dashboard > Appearance > Widgets > Edit Off-canvas Sidebar
 
 ## Enable or disable the off-canvas sidebar
 
-You can go to Today News Options > Header > Header > Off-Canvas Menu > Enable or disable to show or hide the mOff-Canvas menu.
+You can go to Today News Options > Header > Header > Off-Canvas Menu > Enable or disable to show or hide the Off-Canvas menu.
 
 Choose the off-canvas sidebar, set the off-canvas panel width, animation and direction. 
 

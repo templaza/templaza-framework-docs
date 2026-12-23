@@ -97,4 +97,25 @@ They are typically products that are more profitable or better quality or more e
 
 Product badges are used to add badges to products to highlight key features, special offers and more. Product badges can enhance customer understanding of key product features, highlight promotions and products with time-limited offers, improve click-through rates and many more sales-boosting benefits.
 
+* **Catalog Badges:** Show badges on the catalog page.
+* **Badges Layout:** Choose Layout 1 or Layout 2.
+* **Product Badges:** Show badges on the single product page.
+* **Enable Sale Badge**, **Badges Sale type** and **Badge Sale text:** Set up the badge for products on sale. In the text, use `{%}` for the discount percent and `{$}` for the discount amount.
+* **Enable New Badge**, **Badge New text** and **Product Newness:** Set up the badge for new products.
+* **Enable Featured Badge** and **Badge Featured text:** Set up the badge for featured products.
+* **Enable Sold Out Badge** and **Badge Sold out text:** Set up the badge for products that are out of stock.
 
+## 9.Cart Page
+
+* **Update Cart Automatically:** Update the cart when a customer changes a product.
+* **Show Cross-Sells Products:** Show cross-sell products on the cart page. You can also set their title and number.
+
+## 10.Mini cart
+
+Choose whether the mini cart opens in a modal or links to the cart page. This option is labelled **Login type** in the settings.
+
+## 11.Account Login
+
+* **Login type:** Choose whether login opens in a modal or links to the account page.
+* **Login text:** Edit the login text.
+* **Logo:** Select the logo shown in the login modal.

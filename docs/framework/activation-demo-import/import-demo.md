@@ -8,6 +8,14 @@ After activating a theme's license, please go to the Demo Importer tab to import
 
 Here below is an example of importing the demo content of Auto Showroom theme. You can do the same for other themes.
 
+:::warning[Before you import]
+
+Import the demo content on a new WordPress site whenever possible. The importer suggests clearing the database first so that the demo content does not mix with existing content. **Clearing the database permanently deletes your posts, pages, products and settings.**
+
+If your site already has content, back up both the database and the files before you clear anything or start the import.
+
+:::
+
 Click on **Install Demo Data** button to start the import process.
 
 ![Import Demo](./img/import-demo.avif)

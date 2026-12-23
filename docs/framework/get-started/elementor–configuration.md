@@ -3,7 +3,7 @@ sidebar_position: 3
 ---
 
 # Elementor Configuration
-You have to configuration follow this article to use a custom style.
+Follow this article to let Elementor use the styles of your theme.
 
 ![Elementor Style](./img/elementor-style.jpeg)
 

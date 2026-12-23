@@ -40,19 +40,7 @@ To create new custom fields, you should go to WP-admin > Advanced Products > Cus
 
 ### 3.1 Many different field types
 
-You can choose between 25 different input types to add to custom fields, including text boxes, number fields, dropdown lists, checkboxes, radio buttons, image swatches, color swatches, date fields, and file upload.
-
-* **Text** – A normal text input field to collect single-line text
-* **Text area** – To collect multi-line text
-* **Email** – An input field to accept only email addresses
-* **Password** - A single-line text field whose value is obscured. Will alert a user if site is not secure.
-* **URL** – A text field to accept only links (URLs)
-* **Number** – A number field to accept both decimal or whole numbers
-* **Select (drop-down)** – A dropdown field to select one option from a list of options
-* **Checkboxes** – To choose one or more options
-* **Radio buttons** – To select one option from multiple options
-* **True/false** – A single “yes or no” checkbox, which you usually know from “accept the terms of conditions” fields
-* **Paragraph** – If you want to add static blocks of text in between input fields, this does the trick!
+The available field types include text, number, email, select, checkbox, radio button, image, file, gallery, date picker and Google Map. See [Custom Fields](../../../advanced-product/custom-fields.md#many-field-types) for the full list.
 
 ### 3.2 Custom field groups assignment
 

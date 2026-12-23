@@ -4,7 +4,11 @@ sidebar_position: 2
 
 # Theme License Activation
 
-## Activating the theme to use 1-click Import Demo Content
+Activate your theme to use the 1-click Import Demo Content. There are two ways to do this, depending on where you bought it.
+
+## Activate with Envato
+
+Use this option if you bought the theme on ThemeForest.
 
 - Please go to the Theme Options > Dashboard > Click Active Product
 - A popup window will appear and you need to log in to your Envato account
@@ -19,3 +23,14 @@ sidebar_position: 2
 **After the license is verified, your license info will be displayed as below:**
 
 ![Theme Active](./img/theme-active3.avif)
+
+## Activate with a TemPlaza license key
+
+Use this option if you have a license from templaza.com.
+
+1. Log in to [templaza.com](https://templaza.com) and open your [license manager](https://templaza.com/license-manager.html).
+2. Click **Domain Verified** and add the domain of your website.
+3. Copy your license key.
+4. In WordPress, go to **Theme Options > Dashboard**, paste the key in the **TemPlaza License** box, and click **Active Product**.
+
+If you see "License is not active", check that the key is correct and that the domain you added matches your website.
