@@ -16,7 +16,7 @@ The sidebar filter on **Our Classes** page includes different custom fields from
 * Select Custom Fields: Here you can select custom fields that you want to display on the filter.
 * Key Word: Enable this option to display the search by keyword.
 * Limit height field: Enable this option to limit the filter height in case you set up a horizontal filter.
-* Submit text: Edit the Search Court text.
+* Submit text: Edit the text of the search button.
 * Use Ajax Filtering: no filter button needed.
 * Update URL: Enable this option when you want to update the url after selecting filter attributes.
 

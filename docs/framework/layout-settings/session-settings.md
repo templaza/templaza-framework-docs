@@ -67,6 +67,7 @@ Under this tab, the only option is:
 * **Hide on Medium Devices:** Enable to hide the section on laptops.
 * **Hide on Large Devices:** Enable to hide the section on desktops.
 * **Hide on Extra Large Devices:** Enable to hide the section on large screen desktops.
+* **Hide on Extra-Extra Large Devices:** Enable to hide the section on the largest screens.
 
 ![Session](./img/session-responsive.avif)
 

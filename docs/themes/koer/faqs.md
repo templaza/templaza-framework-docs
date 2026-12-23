@@ -53,5 +53,5 @@ body .templaza-nav>.menu-item{
 border:none; 
 }
 ```
-Please go to Plazart Options > Settings > Custom Code > Custom css > add the custom css there. 
+Please go to Koer Options > Settings > Custom Code > Custom css > add the custom css there. 
 

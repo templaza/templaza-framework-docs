@@ -63,6 +63,29 @@ const config = {
     ],
   ],
 
+  plugins: [
+    [
+      '@docusaurus/plugin-client-redirects',
+      {
+        // Addresses that released versions of the plugins link to.
+        redirects: [
+          {
+            from: '/advanced-products-plugin',
+            to: '/category/advanced-products-plugin',
+          },
+          {
+            from: '/guides/system-requirements',
+            to: '/framework/get-started/technical-requirements',
+          },
+        ],
+        createRedirects(path) {
+          const theme = path.match(/^\/themes\/([^/]+)\/intro$/);
+          return theme ? [`/themes/${theme[1]}`] : undefined;
+        },
+      },
+    ],
+  ],
+
   themeConfig:
     /** @type {import('@docusaurus/preset-classic').ThemeConfig} */
     ({

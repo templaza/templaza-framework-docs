@@ -2,7 +2,7 @@
 sidebar_position: 1
 ---
 
-# Technical Requirement
+# Technical Requirements
 ## Requirements:
 - WordPress: 5.7.x or greater.
 - PHP: version 7.4 or greater.

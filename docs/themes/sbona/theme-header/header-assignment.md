@@ -3,7 +3,7 @@ sidebar_position: 5
 ---
 # Header Assignment
 
-Please go to Sport Options > Headers > You can see 6 Prebuilt Headers. 
+Please go to Sports Options > Headers > You can see 6 Prebuilt Headers. 
 
 - Header 1: Assigned to Home version 1
 - Header 2: Assigned to Home version 2

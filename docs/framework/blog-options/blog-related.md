@@ -12,9 +12,7 @@ The **Blog Related** settings allow you to control how related posts are display
 
 **Purpose:** Defines the number of related posts displayed in each row.
 
-* **2 Columns** – Displays 2 related posts per row.
-* **3 Columns** – Displays 3 related posts per row.
-* **4 Columns** – Displays 4 related posts per row.
+Enter a number from 1 to 20. The default is 3.
 
 **When to use:**
 

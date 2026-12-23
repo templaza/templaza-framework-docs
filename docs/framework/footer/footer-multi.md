@@ -3,7 +3,7 @@ sidebar_position: 4
 ---
 # Footer For Multilingual Site
 
-This instruction might be helpful for people who are planning to buil a multilingual site. Ex: You'd like to create a multilingual site in English and Italian. Here below is an example with Autobike theme. You can follow the instruction to build a multilingual footer for other themes.
+This instruction might be helpful for people who are planning to build a multilingual site. Ex: You'd like to create a multilingual site in English and Italian. Here below is an example with Autobike theme. You can follow the instruction to build a multilingual footer for other themes.
 
 ## Create a footer for the second language
 

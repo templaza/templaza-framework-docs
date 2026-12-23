@@ -7,9 +7,9 @@ You can see the breadcrumb section available on inner pages and it contains a ba
 
 ![sport-breadcrumb](./img/sport-breadcrumb.png)
 
-So to change this background image, please go to Sport Options > Templates > Open each template.
+So to change this background image, please go to Sports Options > Templates > Open each template.
 
-* You should go to Sport Options > Templates > ex: Sport courts > Layout.
+* You should go to Sports Options > Templates > ex: Sport courts > Layout.
 * Edit the Breadcrumb section > Design Settings tab > Change the background image. 
 
 ![breadcrumb](./img/sport-breadcrumb-layout.png)

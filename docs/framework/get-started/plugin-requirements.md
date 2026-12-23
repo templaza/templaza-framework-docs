@@ -4,12 +4,18 @@ sidebar_position: 2
 
 # Plugin Requirements
 
+:::note[About the "Theme Options" menu]
+
+This documentation calls the options menu **Theme Options**. In your WordPress admin, the menu has the name of your theme, for example **Autobike Options**.
+
+:::
+
 After installing the theme file, you will get a notification about installing required plugins. You go to **Plugins > Install Plugins** to install them.
 
 ## TemPlaza Framework & UI Pro
 We use TemPlaza Framework for global styles and scripts and UI Pro for Elementor Widgets. They are required for all themes of TemPlaza.
 
-Click "Begin installing plugins" to install plugins required Click Install to start the process.
+Click "Begin installing plugins", then click Install to start the process.
 
 ## Elementor
 Since Alita theme, we use Elementor plugin - the best free page builder to build pages instead of WPBakery Page Builder.

@@ -3,7 +3,7 @@ sidebar_position: 5
 ---
 # Advanced Product Options
 
-The theme offers many helpful options to configure the inventory page. You can find them in **Plazart Options > Settings > Advanced Products options.**
+The theme offers many helpful options to configure the inventory page. You can find them in **Koer Options > Settings > Advanced Products options.**
 
 Here you will see options to configure:
 

@@ -9,37 +9,37 @@ Please go to **WP-Admin > Theme Options > Headers >** Edit the current header or
 
 ## Header Mode
 
-TemPlaza framework offers you 3 header modes: **Horizontal, Stacked, and Sidebar**
+TemPlaza framework offers you 4 header modes: **Horizontal, Stacked, Sidebar, and Header Animation**
 
 ![Header Mode](./img/header-mode.avif)
 
 ## 1. Horizontal Menu Mode
 
-When you select Horizontal mode then Horizontal Menu mode will appear with 3 options (Left, Center, or Right)
+When you select Horizontal mode then Horizontal Menu mode will appear with 4 options (Left, Center, Right, or Justify)
 
 ![Horizontal Menu](./img/menu-horizontal.jpeg)
 
 ### Horizontal Menu Left
 
-Select the Left option will display the header horizontally on the left as in the image below:
+Select the Left option to display the menu on the left as in the image below:
 
 ![Menu Left](./img/menu-left.jpeg)
 
 ### Horizontal Menu Center
 
-Select the Left option will display the header horizontally at the center as in the image below:
+Select the Center option to display the menu at the center as in the image below:
 
 ![Menu Center](./img/menu-center.avif)
 
 ### Horizontal Menu Right
 
-Select the Left option will display the header horizontally on the right as in the image below:
+Select the Right option to display the menu on the right as in the image below:
 
 ![Menu Right](./img/menu-right.avif)
 
 ## 2. Stacked Menu Mode
 
-When you select Stacked mode then Stacked Menu mode will appear with 3 options (Stack Center, Stack Separated , and Stacked Divided)
+When you select Stacked mode then Stacked Menu mode will appear with 5 options (Center Balance, Stacked Center, Stacked Separated, Stacked Divided, and Stacked Left)
 
 ![Menu Stacked](./img/stacked.avif)
 
@@ -67,7 +67,11 @@ When sidebar menu mode is activated, the main menu will display on the left or r
 
 ![Sidebar Menu](./img/sidebar-menu.avif)
 
-## 4. Sticky Header
+## 4. Header Animation Mode
+
+When you select Header Animation, the Animation Menu Mode option appears with 2 choices: Left and Center.
+
+## 5. Sticky Header
 
 In case you want the main menu to display when scrolling down, you can enable the sticky header option. 
 

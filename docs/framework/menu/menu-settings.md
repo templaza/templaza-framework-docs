@@ -7,7 +7,7 @@ Go to **Theme Options > Settings > Menu > Drop-down** menu. You'll see some sett
 
 
 * Please go to **Admin > Theme Options > Settings > Menu**
-*You can adjust the padding and margin (top, right, bottom, left) with unit values (em, px, %) to make them match the design beautifully.
+* You can adjust the padding and margin (top, right, bottom, left) with unit values (em, px, %) to make them match the design beautifully.
 
 ![Main Menu](./img/mainmenu.avif)
 

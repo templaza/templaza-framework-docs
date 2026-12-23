@@ -39,9 +39,19 @@ You can then apply this preset to your header layout, allowing consistent stylin
 * **Efficiency**: Avoid reconfiguring settings each time
 * **Flexibility**: Easily switch between different header styles (e.g., dark vs light header)
 
+### Where Presets Are Stored
+
+:::warning
+
+Presets are saved as files inside the parent theme folder: `wp-content/themes/your-theme/templaza-framework/presets`. Their images are saved in `templaza-framework/images/presets` in the same theme folder. Updating or reinstalling the theme replaces that folder, so presets you created yourself can be lost.
+
+Before you update the theme, download both folders. Upload them again after the update.
+
+:::
+
 ### Typical Workflow
 
-1. Create a preset (like in your screenshot)
+1. Create a preset
 2. Configure header layout settings
 3. Save the preset
 4. Apply it to any layout or page where needed

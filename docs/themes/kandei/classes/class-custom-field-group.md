@@ -10,6 +10,6 @@ Field groups are created to attach fields to Classes. Each field group contains 
 
 ![add-field-group.png](./img/add-field-group.png)
 
-Go to Advanced Products  > Custom Field Groups > Click Add New button to create your own field groups. Next, give the field group a relevant and descriptive title, such as “Court Information” or “Court Map”.
+Go to Advanced Products  > Custom Field Groups > Click Add New button to create your own field groups. Next, give the field group a relevant and descriptive title, such as “Class Information” or “Class Map”.
 
 About the Branch Assignment, you need to assign custom field groups to one or more Branches. If you don't assign the custom field group to a branch, custom fields will not be displayed properly in each product.

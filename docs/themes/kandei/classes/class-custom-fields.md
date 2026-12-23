@@ -31,7 +31,7 @@ For example, the Lecture field is assigned to the Course Features group. This al
 The Field Display settings control where the custom field's value is displayed on the frontend:
 
 * Show in listing view – Choose Yes to display the field value in product listing pages.
-* Show in search view – Choose Yes to include the field value in search results.
+* Show in search view – Choose Yes to show the field as a filter in the product search form.
 
 Select No if the field is still available when editing products but it's not displayed in those views.
 
